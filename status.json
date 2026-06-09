@@ -1,0 +1,23 @@
+{
+    "service_status": "idle",
+    "started_at": "2026-06-09T11:56:26.198134",
+    "last_used": "2026-06-09T11:56:43.743675",
+    "runtime_seconds": 17,
+    "idle_seconds": 0,
+    "cpu_usage_percent": 0.7,
+    "cpu_cores_allocated": 12,
+    "process_id": 8000,
+    "last_transcription_ms": 11261,
+    "total_transcriptions": 5,
+    "auto_stop_enabled": false,
+    "check_interval_minutes": 5,
+    "idle_threshold_minutes": 25,
+    "business_start_hour": 9,
+    "business_end_hour": 22,
+    "cpu_total_cores": 12,
+    "cpu_used_cores": 2.04,
+    "gpu_name": "NVIDIA GeForce GTX 1650",
+    "gpu_usage_percent": 0.0,
+    "gpu_memory_used_mb": 386.0,
+    "gpu_memory_total_mb": 4096.0
+}
